@@ -1,0 +1,21 @@
+---------------------------------------------------------------------------------------------------
+Version: 0.2.0
+Date: 2026-11-27
+  Graphics:
+    - The singularity is now 3D: a shaded black sphere with a purple rim, and an accretion swirl tilted toward the camera whose far half passes behind the sphere.
+    - Scribbled orbits replace the single ring: thin glowing loops that cross over each other in the same belt, drawn live by script. The far side of each one passes behind the sphere.
+    - Fed singularities breathe slowly in and out with a calm, tidy belt of orbits. When the beam moves on, the breathing turns ragged, the swirl dims and slows, and the orbits go wild: more of them appear, and they tip, stretch and precess faster until it collapses. Re-feeding it calms it back down.
+    - The collapse shockwave and the sparks falling into the singularity lie in the same tilted plane.
+    - The beam now ends behind the sphere, and the shadow on the ground is smaller and softer.
+  Features:
+    - Map setting "Singularity detail": Low, Medium (default), High or Ultra. Only changes how many orbits are drawn and how smoothly they move, never the damage.
+---------------------------------------------------------------------------------------------------
+Version: 0.1.0
+Date: 2026-11-27
+  Features:
+    - First test build. A 3x3 armor module, one per grid, that locks a pitch-black beam onto nearby enemies and tears open a singularity where it lands.
+    - Sticky targeting: the beam stays on its target until it dies or leaves range, then picks the enemy closest to its singularity, so one black hole keeps feeding as long as there's something to pull in.
+    - Singularities pull enemies in (bigger enemies resist), hold them in a slow orbit near the core, damage everything inside and swallow corpses. Fed singularities crawl toward the target and grow; every enemy swallowed feeds them a little more.
+    - A singularity the beam leaves starves for 2 seconds, then collapses with a shockwave that flings what it held back out.
+    - Custom Void damage type, with a map setting to use laser damage (and vanilla resistances) instead. Laser weapon damage research makes it stronger either way.
+    - Map settings: damage type, damage multiplier, range, and pulling big enemies as easily as small ones. Startup setting: power draw.

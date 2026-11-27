@@ -1,0 +1,12 @@
+{
+  "name": "WePlayVoidBeam",
+  "version": "0.2.0",
+  "title": "WePlay: Void Beam Equipment",
+  "author": "WePlay",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base >= 2.0",
+    "WePlayBeamLib >= 0.19.0"
+  ],
+  "description": "A 3x3 armor module that locks a pitch-black beam onto nearby enemies and tears open a singularity where it lands. The black hole pulls enemies in, stops them in their tracks and swallows what it kills, and it lives as long as the beam keeps feeding it. An alternative to personal laser defense. One per grid."
+}
